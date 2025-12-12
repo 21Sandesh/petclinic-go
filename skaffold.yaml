@@ -1,0 +1,11 @@
+apiVersion: skaffold/v1beta16
+kind: Config
+build:
+  artifacts:
+  - image: petclinic-vets
+  local:
+    push: true
+deploy:
+  kubectl:
+    manifests:
+    - k8s/*.yaml
